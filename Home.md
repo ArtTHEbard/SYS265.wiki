@@ -1,7 +1,7 @@
 Here we go! Sam's Tech Journal for SYS265
 
 # Week 1
-> Total configuration of my base network environment. Most of the work here was review from SYS255, but review was needed for Windows Server Core. IMportant steps for setting up the Firewall was ensuring that the two interfaces (em0 and em1) were properly assigned to the correct Wan/Lan network. I also learned how to better use powershell in the joining process for domain workstations. 
+> Total configuration of my base network environment. Most of the work here was review from SYS255, but review was needed for Windows Server Core. IMportant steps for setting up the Firewall was ensuring that the two interfaces (em0 and em1) were properly assigned to the correct Wan/Lan network. I also learned how to better use powershell in the joining process for domain workstations. Some troubleshooting was Powershell Syntax and figuring out that I needed to not add ".local' when joining my domain. 
 *  [Bard Net Passwords](https://github.com/ArtTHEbard/SYS265/wiki/Passwords)
 *  [Bard Net Addresses](https://github.com/ArtTHEbard/SYS265/wiki/BardNet-Addresses)
 *  [Using Windows Core](https://github.com/ArtTHEbard/SYS265/wiki/Managing--Server-Core)
