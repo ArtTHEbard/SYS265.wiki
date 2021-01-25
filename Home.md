@@ -6,4 +6,5 @@ Here we go! Sam's Tech Journal for SYS265
 *  [Bard Net Addresses](https://github.com/ArtTHEbard/SYS265/wiki/BardNet-Addresses)
 *  [Using Windows Core](https://github.com/ArtTHEbard/SYS265/wiki/Managing--Server-Core)
 * [Powershell](https://github.com/ArtTHEbard/SYS265/wiki/Powershell)
+* [Domain Controller Setup](https://github.com/ArtTHEbard/SYS265/wiki/Domain-Controller-Checklist)
 
