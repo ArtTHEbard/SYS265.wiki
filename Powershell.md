@@ -11,8 +11,10 @@
 * List Domain Users
   * `Get-ADUser -filter 'Name -like "name*" -Properties MemberOf`
 * List DNS entries
-### Network Test
-* Test-Connection network address -TraceRoute -Hops 3
   * `Get-DNSClientServerAddress`
   * `Get-DnsServerResourceRecord -ZoneName domain -ComputerName domaincontroller -RRType A`
+  * `Get-dnsServerResourceRecord -ZoneName reversename -ComputerName domaincontroller --RRType PTR`
+### Network Test
+* `Test-Connection network address -TraceRoute -Hops 3`
+  
  
