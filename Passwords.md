@@ -10,3 +10,7 @@
 
 ### MGMT01
 * Administrator **L@ught3r**
+
+### Domain Users
+* sjohnson (Domain) : R0cky!@#
+* sjohnson-adm (Domain Admin): R3xxyB01
