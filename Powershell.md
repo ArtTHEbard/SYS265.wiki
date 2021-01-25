@@ -5,4 +5,12 @@
   * -DomainCredentials can be used in a domain, if acting locally, run powershell as admin and delete that flag. 
 * Join domain: `Add-Computer -DomainName Domain01 -Restart`
   * Use domain creds when asked. 
+### Domain Controls
+* List Domain Computers
+  * `Get-ADComputer -Filter *`
+* List Domain Users
+  * `Get-ADUser -filter 'Name -like "name*" -Properties MemberOf`
+* List DNS entries
+  * `Get-DNSClientServerAddress`
+  * `Get-DnsServerResourceRecord -ZoneName domain -ComputerName domaincontroller -RRType A`
  
