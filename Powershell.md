@@ -1,0 +1,7 @@
+> This page will cover all of the new Powershell knowledge I acquired over the course of this class.
+
+### Setting up Workstation to join domain (Rename, join)
+* Rename: `Rename-Computer -NewName "Server044" -DomainCredential Domain01\Admin01 -Restart`
+  * -DomainCredentials can be used in a domain, if acting locally, run powershell as admin and delete that flag. 
+* Join domain: `Add-Computer -DomainName Domain01 -Restart`
+  * Use domain creds when asked. 
