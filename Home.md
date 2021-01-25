@@ -2,4 +2,4 @@ Here we go! Sam's Tech Journal for SYS265
 
 # Week 1
 > Total configuration of my base network environment. Most of the work here was review from SYS255, but review was needed for Windows Server Core. IMportant steps for setting up the Firewall was ensuring that the two interfaces (em0 and em1) were properly assigned to the correct Wan/Lan network. 
-*  
+*  [Network Passwords](https://github.com/ArtTHEbard/SYS265/wiki/Passwords)
