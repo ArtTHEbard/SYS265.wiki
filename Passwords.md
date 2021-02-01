@@ -14,3 +14,6 @@
 ### Domain Users
 * sjohnson (Domain) : R0cky!@#
 * sjohnson-adm (Domain Admin): R3xxyB01
+
+### Web01
+* samjohnson: THebainted1
