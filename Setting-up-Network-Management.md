@@ -26,4 +26,4 @@
   * I added my Community with my string info and set the Rights to READ ONLY. I then set the SNMP packets acceptance list to be nmon1, and restarted the service.
 ### Testing SNMP
 * On my web01, I ran the command "tcpdump -i ens192 port 161 -c10 AAA" to capture packets coming over port 161
-* This was able to let me capture SNMP packets coming from nmon1 going to web01 from the previously used **snmpwalk ** command, showing my community string in clear text. Yikes!
+* This was able to let me capture SNMP packets coming from nmon1 going to web01 from the previously used **snmpwalk** command, showing my community string in clear text. Yikes!
