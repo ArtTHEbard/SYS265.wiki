@@ -11,4 +11,4 @@ Here we go! Sam's Tech Journal for SYS265
 # Week 2
 > This week consisted of getting network monitoring tools operating on my network, as well as setting up DHCP.  I decided to knock out the DHCP first, to avoid any IP conflicts in the monitoring programs. To do this, I decided to use the Pfsense DHCP function, following these [steps](https://github.com/ArtTHEbard/SYS265/wiki/Setting-up-DHCP).
 
-> The next job this week was to set up network management services in my environment. The guide on how to set up the service is [here]. 
+> The next job this week was to set up network management services in my environment. The guide on how to set up the service is (https://github.com/ArtTHEbard/SYS265/wiki/Setting-up-Network-Management). 
