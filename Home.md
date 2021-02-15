@@ -14,3 +14,5 @@ Here we go! Sam's Tech Journal for SYS265
 > The next job this week was to set up network management services in my environment. The guide on how to set up the service is [here](https://github.com/ArtTHEbard/SYS265/wiki/Setting-up-Network-Management). 
 
 > Some topics this week that warranted further research and refreshing were how to configure remote management on [Windows Server Firewall Rules](https://github.com/ArtTHEbard/SYS265/wiki/Allowing-Remote-Management-on-Windows-Server), some additional research into [using SNMP more effectively](https://pandorafms.com/blog/snmp-monitoring/), and making myself a CentOS configuration [cheatsheet](https://github.com/ArtTHEbard/SYS265/wiki/CentOS-Cheatsheet)
+
+# Week 3
