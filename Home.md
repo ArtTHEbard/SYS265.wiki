@@ -22,3 +22,4 @@ Here we go! Sam's Tech Journal for SYS265
 * When asked to make your first instance on AWS, select "New Key Pair" from the dropdown menu.  This will generate a .pem file which you should download to your device.  DO NOT LOSE THIS FILE.
 * In SSH, use the -i flag to point to the .pem file, this will allow you to connect. 
 * [EC2 Firewall and Security Groups](https://github.com/ArtTHEbard/SYS265/wiki/EC2-Firewalling-and-Security-Groups)
+> AWS is an incredibly powerful tool for wide scale deployment and management of network environments.  For me, the security groups are the most useful tool so far.  Having firewall rules exist outside of each device allows for much easier management across a lot of devices.  As more and more companies require network infrastructure to survive, AWS is going to be a very useful tool in the belt. 
