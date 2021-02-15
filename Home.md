@@ -16,3 +16,7 @@ Here we go! Sam's Tech Journal for SYS265
 > Some topics this week that warranted further research and refreshing were how to configure remote management on [Windows Server Firewall Rules](https://github.com/ArtTHEbard/SYS265/wiki/Allowing-Remote-Management-on-Windows-Server), some additional research into [using SNMP more effectively](https://pandorafms.com/blog/snmp-monitoring/), and making myself a CentOS configuration [cheatsheet](https://github.com/ArtTHEbard/SYS265/wiki/CentOS-Cheatsheet)
 
 # Week 3
+> This week, we dived into the wonderful world of AWS, Amazon's cloud hosting and deployment service.  A couple important things to note here:
+* When asked to make your first instance on AWS, select "New Key Pair" from the dropdown menu.  This will generate a .pem file which you should download to your device.  DO NOT LOSE THIS FILE.
+* In SSH, use the -i flag to point to the .pem file, this will allow you to connect. 
+* [EC2 Firewall and Security Groups](https://github.com/ArtTHEbard/SYS265/wiki/EC2-Firewalling-and-Security-Groups)
