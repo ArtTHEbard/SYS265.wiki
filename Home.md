@@ -11,6 +11,8 @@ Here we go! Sam's Tech Journal for SYS265
 # Week 2
 > This week consisted of getting network monitoring tools operating on my network, as well as setting up DHCP.  I decided to knock out the DHCP first, to avoid any IP conflicts in the monitoring programs. To do this, I decided to use the Pfsense DHCP function, following these [steps](https://github.com/ArtTHEbard/SYS265/wiki/Setting-up-DHCP).
 
+> AWS is certainly a powerful tool with many perceived uses and advantages in a network environment. For me, the security groups and rules existing outside the individual systems is fantastic, as it allows for management on a much larger scale with a lot less manpower and man hours.  All of the technology AWS is employing is leaning towards wide scale management and deployment, something that more and more businesses are needing today. It certainly will be a good tool to add to the belt. 
+
 > The next job this week was to set up network management services in my environment. The guide on how to set up the service is [here](https://github.com/ArtTHEbard/SYS265/wiki/Setting-up-Network-Management). 
 
 > Some topics this week that warranted further research and refreshing were how to configure remote management on [Windows Server Firewall Rules](https://github.com/ArtTHEbard/SYS265/wiki/Allowing-Remote-Management-on-Windows-Server), some additional research into [using SNMP more effectively](https://pandorafms.com/blog/snmp-monitoring/), and making myself a CentOS configuration [cheatsheet](https://github.com/ArtTHEbard/SYS265/wiki/CentOS-Cheatsheet)
