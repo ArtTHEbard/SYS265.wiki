@@ -23,3 +23,9 @@ Here we go! Sam's Tech Journal for SYS265
 * In SSH, use the -i flag to point to the .pem file, this will allow you to connect. 
 * [EC2 Firewall and Security Groups](https://github.com/ArtTHEbard/SYS265/wiki/EC2-Firewalling-and-Security-Groups)
 > AWS is an incredibly powerful tool for wide scale deployment and management of network environments.  For me, the security groups are the most useful tool so far.  Having firewall rules exist outside of each device allows for much easier management across a lot of devices.  As more and more companies require network infrastructure to survive, AWS is going to be a very useful tool in the belt. 
+
+# Week 4
+> This week we began working on Docker. Over the course of this lab, I needed to brush up of a variety of topics, as well as do quite a bit of additional research to be able to use Docker effectively.  Below are the individual guides built from my research:
+* [Configuring Ubuntu](https://github.com/ArtTHEbard/SYS265/wiki/Configuring-Ubuntu)
+* [Docker Guide](https://github.com/ArtTHEbard/SYS265/wiki/Docker-Configuration-and-Usage.)
+> Docker is a very powerful software for running applications in a streamlined and compartmentalized way. While conceptually simple to set up, the configuration files for new projects are a little hard to work with in terms of syntax.  Need to remember NOT to use TAB. That was truly my only holdup in this lab.  Thankfully, Docker has a nice error output method that tells you the syntax error and location. Very nice indeed. 
