@@ -8,4 +8,4 @@
 
 > Next, I configured the docker-compose.yml file within this new directory.  Within this file, I call for the creation of the Docker app utilizing the Gitea Web service on the front, supported by a MariaDB database on the backend.  The following shows my configuration for the docker-compose.yml:
 
-![Docker-compose.yml](https://imgur.com/Rdg6vyy)
+![Docker-compose.yml](https://imgur.com/a/c0U8QP2)
