@@ -16,3 +16,6 @@
 
 > The Docker app should now be up and running, noted by the command line output.  On MGMT01, I browsed to Docker01-samjohnson using port 3000, and used the GUI to continue the Gitea setup.
 
+![](https://github.com/ArtTHEbard/SYS265/blob/main/git3.PNG)
+
+> 
