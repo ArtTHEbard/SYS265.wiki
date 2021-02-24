@@ -42,3 +42,4 @@
 * git push
 
 > After entering my Gitea accounts username and password, the push was successful. 
+![](https://github.com/ArtTHEbard/SYS265/blob/main/git5.PNG)
