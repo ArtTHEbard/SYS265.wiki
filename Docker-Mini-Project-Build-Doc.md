@@ -18,4 +18,13 @@
 
 ![](https://github.com/ArtTHEbard/SYS265/blob/main/git3.PNG)
 
-> 
+> I selected Register in order to finish installing Gitea onto my box.  I selected POSTGRE from the dropdown menu of available database types, and filled in the following info based on my config file:
+* Host: db:5432
+* User: gitea
+* Password: gitea
+* Name: gitea
+
+> I changed the Site name to reflect my network, Bard Net, and finalized the install. Creating new users was as easy as selecting the Register button again, and filling out the necessary information. 
+
+### Using Gitea
+> To create a new Repository, use the "+" icon and select Repository, then fill out the necessary fields.  Gitea works almost exactly like GitHub, so most of the functions were easy for me to figure out. 
