@@ -28,3 +28,17 @@
 
 ### Using Gitea
 > To create a new Repository, use the "+" icon and select Repository, then fill out the necessary fields.  Gitea works almost exactly like GitHub, so most of the functions were easy for me to figure out. 
+
+> On MGMT01, I downloaded Git from their official website.  After installing, I launched the GIT CMD program. First I configured my GIT profile:
+* git config --global user.email EMAIL
+* git config --global user.name "NAME"
+
+> After that, I used the command line on MGMT01 to create and push a test .txt file.  My efforts were successful. 
+* git clone http://10.0.5.12:3000/Bard_Net/Bard-Net-Scripts.git
+* cd Bard-Net-Scripts
+* echo Test Script > scripts.txt
+* git add script.txt
+* git commit -m "Commit Test"
+* git push
+
+> After entering my Gitea accounts username and password, the push was successful. 
