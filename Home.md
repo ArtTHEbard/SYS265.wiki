@@ -36,4 +36,5 @@ Here we go! Sam's Tech Journal for SYS265
 > The second half of this week's work was working on a SSH hardening script that would use SSH keys to allow passwordless logins to Docker01.  In order to make this work, I first had to create a key pair on Web01, the device I was using to connect to Docker01.  The following command created the keypair:
 * `ssh-keygen -t rsa -C "sys265"`
 > I pushed the public key to my GitHub, so that I could pull it down easily onto Docker01 and use it to configure the SSH connection.  In order to get a passwordless user for SSH logins, I had to follow a very specific series of steps, including creating .ssh directories and copying my key from the GitHub to the new user. To make things easy, I wrote a small bash script that did all of this automatically, which can be found [here.](https://github.com/ArtTHEbard/SYS265/blob/main/linux/centos7/secure-ssh.sh)
+
 > The biggest issue this week was SYNTAX. ALWAYS CHECK YOUR SYNTAX. ALWAYS
