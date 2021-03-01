@@ -29,3 +29,11 @@ Here we go! Sam's Tech Journal for SYS265
 * [Configuring Ubuntu](https://github.com/ArtTHEbard/SYS265/wiki/Configuring-Ubuntu)
 * [Docker Guide](https://github.com/ArtTHEbard/SYS265/wiki/Docker-Configuration-and-Usage.)
 > Docker is a very powerful software for running applications in a streamlined and compartmentalized way. While conceptually simple to set up, the configuration files for new projects are a little hard to work with in terms of syntax.  Need to remember NOT to use TAB. That was truly my only holdup in this lab.  Thankfully, Docker has a nice error output method that tells you the syntax error and location. Very nice indeed. 
+
+# Week 5
+> This week we worked with GitHub and configured it to hold configuration files for my various devices on Bard Net. I used this Git Repo, which made things a lot easier, as I already had it set up and configured for my account. My previous experience working with Git really helped me here, and the fact that last week's project involved git meant I had git pre-configured on Docker01 and MGMT01. The basics of git usage are covered in my build docs for that project [here.](https://github.com/ArtTHEbard/SYS265/wiki/Docker-Mini-Project-Build-Doc)
+
+> The second half of this week's work was working on a SSH hardening script that would use SSH keys to allow passwordless logins to Docker01.  In order to make this work, I first had to create a key pair on Web01, the device I was using to connect to Docker01.  The following command created the keypair:
+* `ssh-keygen -t rsa -C "sys265"`
+> I pushed the public key to my GitHub, so that I could pull it down easily onto Docker01 and use it to configure the SSH connection.  In order to get a passwordless user for SSH logins, I had to follow a very specific series of steps, including creating .ssh directories and copying my key from the GitHub to the new user. To make things easy, I wrote a small bash script that did all of this automatically, which can be found [here.](https://github.com/ArtTHEbard/SYS265/blob/main/linux/centos7/secure-ssh.sh)
+> The biggest issue this week was SYNTAX. ALWAYS CHECK YOUR SYNTAX. ALWAYS
