@@ -17,20 +17,20 @@ Here we go! Sam's Tech Journal for SYS265
 
 > Some topics this week that warranted further research and refreshing were how to configure remote management on [Windows Server Firewall Rules](https://github.com/ArtTHEbard/SYS265/wiki/Allowing-Remote-Management-on-Windows-Server), some additional research into [using SNMP more effectively](https://pandorafms.com/blog/snmp-monitoring/), and making myself a CentOS configuration [cheatsheet](https://github.com/ArtTHEbard/SYS265/wiki/CentOS-Cheatsheet)
 
-# Week 3
+# Week 4
 > This week, we dived into the wonderful world of AWS, Amazon's cloud hosting and deployment service.  A couple important things to note here:
 * When asked to make your first instance on AWS, select "New Key Pair" from the dropdown menu.  This will generate a .pem file which you should download to your device.  DO NOT LOSE THIS FILE.
 * In SSH, use the -i flag to point to the .pem file, this will allow you to connect. 
 * [EC2 Firewall and Security Groups](https://github.com/ArtTHEbard/SYS265/wiki/EC2-Firewalling-and-Security-Groups)
 > AWS is an incredibly powerful tool for wide scale deployment and management of network environments.  For me, the security groups are the most useful tool so far.  Having firewall rules exist outside of each device allows for much easier management across a lot of devices.  As more and more companies require network infrastructure to survive, AWS is going to be a very useful tool in the belt. 
 
-# Week 4
+# Week 5
 > This week we began working on Docker. Over the course of this lab, I needed to brush up of a variety of topics, as well as do quite a bit of additional research to be able to use Docker effectively.  Below are the individual guides built from my research:
 * [Configuring Ubuntu](https://github.com/ArtTHEbard/SYS265/wiki/Configuring-Ubuntu)
 * [Docker Guide](https://github.com/ArtTHEbard/SYS265/wiki/Docker-Configuration-and-Usage.)
 > Docker is a very powerful software for running applications in a streamlined and compartmentalized way. While conceptually simple to set up, the configuration files for new projects are a little hard to work with in terms of syntax.  Need to remember NOT to use TAB. That was truly my only holdup in this lab.  Thankfully, Docker has a nice error output method that tells you the syntax error and location. Very nice indeed. 
 
-# Week 5
+# Week 6
 > This week we worked with GitHub and configured it to hold configuration files for my various devices on Bard Net. I used this Git Repo, which made things a lot easier, as I already had it set up and configured for my account. My previous experience working with Git really helped me here, and the fact that last week's project involved git meant I had git pre-configured on Docker01 and MGMT01. The basics of git usage are covered in my build docs for that project [here.](https://github.com/ArtTHEbard/SYS265/wiki/Docker-Mini-Project-Build-Doc)
 
 > The second half of this week's work was working on a SSH hardening script that would use SSH keys to allow passwordless logins to Docker01.  In order to make this work, I first had to create a key pair on Web01, the device I was using to connect to Docker01.  The following command created the keypair:
@@ -38,3 +38,10 @@ Here we go! Sam's Tech Journal for SYS265
 > I pushed the public key to my GitHub, so that I could pull it down easily onto Docker01 and use it to configure the SSH connection.  In order to get a passwordless user for SSH logins, I had to follow a very specific series of steps, including creating .ssh directories and copying my key from the GitHub to the new user. To make things easy, I wrote a small bash script that did all of this automatically, which can be found [here.](https://github.com/ArtTHEbard/SYS265/blob/main/linux/centos7/secure-ssh.sh)
 
 > The biggest issue this week was SYNTAX. ALWAYS CHECK YOUR SYNTAX. ALWAYS
+
+# Week 7
+> This week we dived into Ansible, a useful tool for remote configuration and automation.  For this weeks documentation, I have written a few short guides for the different steps I took to complete the lab.  Firstly, I have to prepare my controller VM to act as an Ansible control station and my two ansible vms to act as remote servers. That guide can be found here.  
+
+> The next step of my journey was to configure and use Ansible and Ansible playbooks.  INformation of that and the playbooks I used can be found here. 
+
+> I ran into a few troubleshooting steps this week, but most of them were related to syntax errors.  One thing I had to do was preinstall Chocolatey on my Windows machines, as the files being auto installed by Ansible did not seem to be working properly. 
