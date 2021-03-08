@@ -40,8 +40,8 @@ Here we go! Sam's Tech Journal for SYS265
 > The biggest issue this week was SYNTAX. ALWAYS CHECK YOUR SYNTAX. ALWAYS
 
 # Week 7
-> This week we dived into Ansible, a useful tool for remote configuration and automation.  For this weeks documentation, I have written a few short guides for the different steps I took to complete the lab.  Firstly, I have to prepare my controller VM to act as an Ansible control station and my two ansible vms to act as remote servers. That guide can be found here.  
+> This week we dived into Ansible, a useful tool for remote configuration and automation.  For this weeks documentation, I have written a few short guides for the different steps I took to complete the lab.  Firstly, I have to prepare my controller VM to act as an Ansible control station and my two ansible vms to act as remote servers. That guide can be found [here](https://github.com/ArtTHEbard/SYS265/wiki/Configuring-my-Ansible-VMs).  
 
-> The next step of my journey was to configure and use Ansible and Ansible playbooks.  INformation of that and the playbooks I used can be found here. 
+> The next step of my journey was to configure and use Ansible and Ansible playbooks.  INformation of that and the playbooks I used can be found [here](https://github.com/ArtTHEbard/SYS265/wiki/Using-Ansible). 
 
 > I ran into a few troubleshooting steps this week, but most of them were related to syntax errors.  One thing I had to do was preinstall Chocolatey on my Windows machines, as the files being auto installed by Ansible did not seem to be working properly. 
