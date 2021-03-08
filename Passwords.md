@@ -17,3 +17,7 @@
 
 ### Web01 & Nmon1
 * samjohnson: THebainted1
+
+### Controller, Ansible1, ansible2
+* sjohnson: Thebainted1
+* deployer: ForTheKing
