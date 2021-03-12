@@ -4,25 +4,7 @@
 * In order to set a static IP address in Ubuntu, edit the /elc/netplan/CONFIGFILENAME.yaml
 * Add lines to the file to look like this:
 
-network:
-  
-version: 2
-  
-renderer: networkd
-  
-ethernets:
-    
-enp0s3:
-    
- dhcp4: no
-     
-addresses: [192.168.1.222/24]
-     
-gateway4: 192.168.1.1
-     
-nameservers:
-      
-addresses: [8.8.8.8,8.8.4.4]
+Reference this [file.](https://github.com/ArtTHEbard/SYS265/blob/main/docker01/00-installer-config.yaml)
 
 * After this file is configured, use the command `netplan apply`
 
