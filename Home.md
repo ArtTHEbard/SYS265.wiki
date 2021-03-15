@@ -45,3 +45,8 @@ Here we go! Sam's Tech Journal for SYS265
 > The next step of my journey was to configure and use Ansible and Ansible playbooks.  INformation of that and the playbooks I used can be found [here](https://github.com/ArtTHEbard/SYS265/wiki/Using-Ansible). 
 
 > I ran into a few troubleshooting steps this week, but most of them were related to syntax errors.  One thing I had to do was preinstall Chocolatey on my Windows machines, as the files being auto installed by Ansible did not seem to be working properly. 
+
+# Week 8
+> This week we worked with a new CentOS service, Cockpit.  Over the course of this lab, I ran into a few various issues and had to do a bit of additional research, particularly in relations to the nmcli command and getting my networking correct.  These issues and how I addressed them will be covered in the individual topic pages. I was able to use my pre-existing [CentOS Cheatsheet](https://github.com/ArtTHEbard/SYS265/wiki/CentOS-Cheatsheet) to quickly and easily reconfigure my ansible2 box for the purposes of this lab. 
+
+> Part of this configuration included the use of [nmcli](https://github.com/ArtTHEbard/SYS265/wiki/Using-NMCLI), which took some perfection. After my box was configured, I followed these [steps](https://github.com/ArtTHEbard/SYS265/wiki/Cockpit) to configure Cockpit on my box and get it functional.
