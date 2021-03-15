@@ -20,3 +20,4 @@
 ### Configure SSH
 * edit the /etc/ssh/sshd_config and change PermitRootLogin yes to PermitRootLogin no
 * Add the line "AllowUsers username" at the end of the file to reflect a sudo user you have created. 
+* systemctl restart NetworkManager
