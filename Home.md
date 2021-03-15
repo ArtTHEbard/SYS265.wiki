@@ -50,3 +50,8 @@ Here we go! Sam's Tech Journal for SYS265
 > This week we worked with a new CentOS service, Cockpit.  Over the course of this lab, I ran into a few various issues and had to do a bit of additional research, particularly in relations to the nmcli command and getting my networking correct.  These issues and how I addressed them will be covered in the individual topic pages. I was able to use my pre-existing [CentOS Cheatsheet](https://github.com/ArtTHEbard/SYS265/wiki/CentOS-Cheatsheet) to quickly and easily reconfigure my ansible2 box for the purposes of this lab. 
 
 > Part of this configuration included the use of [nmcli](https://github.com/ArtTHEbard/SYS265/wiki/Using-NMCLI), which took some perfection. After my box was configured, I followed these [steps](https://github.com/ArtTHEbard/SYS265/wiki/Cockpit) to configure Cockpit on my box and get it functional.
+
+> In order to complete todays lab, I needed to do additional research to refine my CentOS guide and add additional instructions for properly configuring networking.  Those changes are reflected in my CentOS Cheatsheet page.  I also did additional research into the various other tasks Cockpit could complete on the managed devices.  I found that I was able to control my firewall, add users, view error logs from various services, and control SELinux.  I also researched if Cockpit was compatible with Windows, but unfortunately, it is not natively supported. 
+
+# Articles
+[[CenOS Cheatsheet]]
