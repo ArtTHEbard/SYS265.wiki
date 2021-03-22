@@ -53,6 +53,9 @@ Here we go! Sam's Tech Journal for SYS265
 
 > In order to complete todays lab, I needed to do additional research to refine my CentOS guide and add additional instructions for properly configuring networking.  Those changes are reflected in my CentOS Cheatsheet page.  I also did additional research into the various other tasks Cockpit could complete on the managed devices.  I found that I was able to control my firewall, add users, view error logs from various services, and control SELinux.  I also researched if Cockpit was compatible with Windows, but unfortunately, it is not natively supported. 
 
+# Week 9
+> This week we tackled DFS, which allows for file sharing and remote file management.  I was able to do this by installing Windows Server roles on two new Server Core boxes and my MGMT box. The details of my install steps are [here.](https://github.com/ArtTHEbard/SYS265/wiki/Creating-File-Shares) I had one BIG issue with this lab, in which DFS refused to allow Namespaces to be created. This was because my DNS entry for MGMT01 was flawed so that the auto fill value dropped the last few values of the machine name. 
+
 # Articles
 * [[CentOS Cheatsheet]]
 * [[Configuring-Ubuntu]]
@@ -69,6 +72,7 @@ Here we go! Sam's Tech Journal for SYS265
 * [[Setting-up-Network-Management]]
 * [[Using-Ansible]]
 * [[Using-NMCLI]]
+* [[Creating File Shares]]
 
 # Project Docs
 [[Docker-Mini-Project-Build-Doc]]
