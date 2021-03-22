@@ -1,0 +1,2 @@
+> Using Windows Server to manage Server Cores, Install the **FILE SERVER** Role on the box. 
+* In the Computer Management window, under the Shared Folders menu, select the Shares folder to create new shares. 
