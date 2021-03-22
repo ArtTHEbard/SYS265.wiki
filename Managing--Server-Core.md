@@ -2,3 +2,6 @@
 ### AD
 * `Install-WindowsFeature AD-Domain-Services -IncludeManagementToolsFeature AD-Domain-Services -IncludeManagementTools`
 * `Install-ADDSForest -DomainName bard.local`
+
+### Networking 
+* sconfig is GOAT
