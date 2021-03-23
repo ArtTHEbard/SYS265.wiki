@@ -25,3 +25,6 @@ Reference this [file.](https://github.com/ArtTHEbard/SYS265/blob/main/docker01/0
 * Very important: DO NOT ALLOW ROOT SSH LOGIN. BOD IDEA
 * Edit the file /etc/ssh/sshd_config
 * Modify the line"PermitRootLogin" from yes to no
+
+### Join Domain
+[Guide](https://computingforgeeks.com/join-ubuntu-debian-to-active-directory-ad-domain/)
