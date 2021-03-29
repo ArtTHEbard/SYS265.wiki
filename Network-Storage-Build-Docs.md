@@ -51,3 +51,17 @@
   * Try getting to the home directory, and making a new file. 
 
 **SFTP on Windows**
+* In Settings, go to Apps > Apps & features > Manage optional features
+  * Install the OpenSSH Server feature
+  * Binaries are installed to %WINDIR%\System32\OpenSSH
+  * Configuration file (sshd_config) and host keys are installed to %ProgramData%\ssh
+* In powershell:
+  * New-NetFirewallRule -Name sshd -DisplayName 'OpenSSH SSH Server' -Enabled True -Direction Inbound -Protocol TCP -Action Allow -LocalPort 22 -Program "C:\System32\OpenSSH\sshd.exe"
+  * **Replace C:\System32\OpenSSH\sshd.exe with the actual path to the sshd.exe (C:\Program Files\OpenSSH\ssh.exe, had you followed the manual installation instructions above).**
+  * Go to Control Panel > System and Security > Administrative Tools and open Services. Locate OpenSSH SSH Server service.
+If you want the server to start automatically when your machine is started: Go to Action > Properties. In the Properties dialog, change Startup type to Automatic and confirm.
+Start the OpenSSH SSH Server service by clicking the Start the service.
+* Set up SSH public Key Auth
+  * Create the .ssh folder (for the authorized_keys file) in your Windows account profile folder (typically in C:\Users\username\.ssh)
+  * Set permissions so that the account that runs OpenSSH SSH Server service (typically SYSTEM or sshd) needs to have a read access to the file.
+  * 
