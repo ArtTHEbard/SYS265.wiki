@@ -24,3 +24,6 @@
   * Under the storage section, select "Mariadb"
   * For the database field, put `db`, and `nextcloud` for the database table and username, and whatever password you set in the docker file as the password. 
   * **During installation, if some kind of PHP Name service error is encountered, we fixed this by changing our docker version from 2 to 3 in the docker-compose file.**
+
+**SFTP on Ubuntu**
+* 
