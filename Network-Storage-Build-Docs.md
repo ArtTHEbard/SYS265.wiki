@@ -26,4 +26,28 @@
   * **During installation, if some kind of PHP Name service error is encountered, we fixed this by changing our docker version from 2 to 3 in the docker-compose file.**
 
 **SFTP on Ubuntu**
-* 
+* Configure your box to be networked with the other machines in the project environment. 
+* Configure VSFTPD on the machine
+  * `sudo apt-get install vsftpd`
+  * `sudo nano /etc/vsftpd.conf`
+  * Add the following lines to the file:
+
+![](https://github.com/ArtTHEbard/SYS265/blob/main/code.PNG)
+
+  * Allow FTP through the firewall: `sudo ufw allow from any to any port 20,21,10000:10100 proto tcp`
+  * `sudo systemctl restart vsftpd`
+  * Configure a new FTP user: `sudo useradd -m ftpuser`, `sudo passwd ftpuser`
+  * To ensure functionality, create a new file in the users Home directory: `sudo bash -c "echo FTP TESTING > /home/ftpuser/FTP-TEST"`
+* Configure the SSH daemon
+  * sudo apt install ssh
+  * sudo nano /etc/ssh/sshd_config
+  * Add the following lines to the bottom of the file:
+
+![](https://github.com/ArtTHEbard/SYS265/blob/main/code1.PNG)
+
+  * `sudo systemctl restart ssh`
+  * Create a new SFTP user: `sudo addgroup sftp`, `sudo useradd -m sftpuser -g sftp`, `sudo passwd sftpuser`, `sudo chmod 700 /home/sftpuser/`
+  * Test connectivity to the SFTP server: `sftp sftpuser@127.0.0.1`
+  * Try getting to the home directory, and making a new file. 
+
+**SFTP on Windows**
