@@ -10,7 +10,7 @@
 * Gateway set to 192.168.1.1, DNS set to 192.168.1.2
 ***
 ### Network Architecture Drawing
-![](https://github.com/ArtTHEbard/SYS265/blob/main/Blank%20Diagram.png)
+![](https://github.com/ArtTHEbard/SYS265/blob/main/Blank%20Diagram%20(1).png)
 ***
 ### Build Documentation
 **Nextcloud**
