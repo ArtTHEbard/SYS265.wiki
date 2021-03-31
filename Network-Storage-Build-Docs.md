@@ -62,6 +62,6 @@
 If you want the server to start automatically when your machine is started: Go to Action > Properties. In the Properties dialog, change Startup type to Automatic and confirm.
 Start the OpenSSH SSH Server service by clicking the Start the service.
 * Set up SSH public Key Auth
-  * Create the .ssh folder (for the authorized_keys file) in your Windows account profile folder (typically in C:\Users\username\.ssh)
+  * Create the .ssh folder (for the authorized_keys file) in your Windows account profile folder (typically in C:\Users\username\ .ssh)
   * Set permissions so that the account that runs OpenSSH SSH Server service (typically SYSTEM or sshd) needs to have a read access to the file.
   * 
