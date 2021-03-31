@@ -6,7 +6,6 @@
 * mgmt01-group4: 192.168.1.10 (Windows Server Core: Managing remote devices)
 * Ubuntu1-group4: 192.168.1.11 (Ubuntu: Hosting Nextcloud server and MariaDB)
 * ubuntu2-group4: 192.168.1.12 (Ubuntu: Hosting SFTP server)
-* Win10-group4: 192.168.1.13 (Windows 10: Hosting SFTP server)
 * Gateway set to 192.168.1.1, DNS set to 192.168.1.2
 ***
 ### Network Architecture Drawing
