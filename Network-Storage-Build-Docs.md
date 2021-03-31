@@ -48,4 +48,3 @@
   * `sudo systemctl restart ssh`
   * Create a new SFTP user: `sudo addgroup sftp`, `sudo useradd -m sftpuser -g sftp`, `sudo passwd sftpuser`, `sudo chmod 700 /home/sftpuser/`
   * Test connectivity to the SFTP server: `sftp sftpuser@127.0.0.1`
-  * Try getting to the home directory, and making a new file. 
