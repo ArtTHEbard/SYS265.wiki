@@ -50,4 +50,11 @@
   * Test connectivity to the SFTP server: `sftp sftpuser@127.0.0.1`
 
 **Connecting Nextcloud External Storage**
-* 
+* Connect to NextCloud on the browser, and log in as the Admin User you created.  Select your user profile in the top right, and click Settings from the dropdown menu.
+* Under the Administration Sidebar, select "External Storage".
+* Input a name for the folder you would like to map, and select "SFTP" from the "Add Storage" dropdown menu. 
+* For the Host field, enter the IP or FQDN of your SFTP server, define the SFTP username on the SFTP server you created in the second field, and use your SFTP username and password to connect to the server.  Under "Available for", select and created Nextcloud users, or leave blank to select all users. 
+![SFTP Host Configuration](https://github.com/ArtTHEbard/SYS265/blob/main/sftp.PNG)
+
+* Click the checkmark, and the green check should appear on the left side. 
+* The SFTP file share will now be available from the Files tab. 
