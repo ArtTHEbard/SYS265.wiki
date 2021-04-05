@@ -56,6 +56,8 @@ Here we go! Sam's Tech Journal for SYS265
 # Week 9
 > This week we tackled DFS, which allows for file sharing and remote file management.  I was able to do this by installing Windows Server roles on two new Server Core boxes and my MGMT box. The details of my install steps are [here.](https://github.com/ArtTHEbard/SYS265/wiki/Creating-File-Shares) I had one BIG issue with this lab, in which DFS refused to allow Namespaces to be created. This was because my DNS entry for MGMT01 was flawed so that the auto fill value dropped the last few values of the machine name. 
 
+# Week 11
+> This week we worked with AD and GPO through powershell.  Adding to the list of applications powershell can have in my environment and enhancing automation purposes. I didn't have any issues working through this lab, as Microsoft has excellent documentation for Powershell commands. I have appended these new commands used to the end of my existing [[Powershell]] page for easy use. 
 # Articles
 * [[CentOS Cheatsheet]]
 * [[Configuring-Ubuntu]]
