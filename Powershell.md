@@ -23,4 +23,4 @@
 * `Remove-ADOrganizationalUnit -Identity "PATH" -Recursive` : Remove OU Object
   
 ### Search Event Logs
-`* Get-EventLog -LogName  -Source `
+`* Get-EventLog -LogName  -Source -Message -EntryType -Newest` : Search Event logs
