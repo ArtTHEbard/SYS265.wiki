@@ -22,4 +22,5 @@
 * `Move-ADObject -Identity "PATH" -TargetPath "PATH" ` : Move OU object
 * `Remove-ADOrganizationalUnit -Identity "PATH" -Recursive` : Remove OU Object
   
- 
+### Search Event Logs
+`* Get-EventLog -LogName  -Source `
